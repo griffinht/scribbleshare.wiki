@@ -1,8 +1,12 @@
 ## Building `board-server` 
 
-`board-server` is an HTTP/WebSocket server written in Java 8. Make sure you have the Java 8 JDK and [Apache Maven](https://maven.apache.org/index.html) installed on your system before attempting to build the project.
+`board-server` is a custom HTTP/WebSocket server written in Java 11 using Netty. While it is recommended to use Docker, you may manually build the server with Apache Maven.
 
-#### Build Steps
+#### Docker 
+
+Run `docker-compose up` in the main directory.
+
+#### Manual
 - Clone this repository to your local machine
 - Run `mvn clean package` in `board-server` to generate server artifact in the newly created `target` folder
 
