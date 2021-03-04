@@ -1,6 +1,4 @@
 
-# Runtime Variables
-
 These variables are access by various parts of the server and can modify how it functions.
 
 ## Setting runtime variables
